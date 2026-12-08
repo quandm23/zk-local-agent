@@ -1,0 +1,21 @@
+{
+  "device_ip": "DIEN_IP_MAY_CHAM_CONG",
+  "device_port": 4370,
+  "comm_password": 0,
+  "device_timeout": 10,
+  "device_encoding": "UTF-8",
+
+  "//code_prefix": "Máy chấm công thứ hai trở đi BẮT BUỘC có tiền tố riêng (M2-, M3-...). Chỉ máy đầu tiên (công ty chính) để trống. Đã đẩy dữ liệu rồi thì KHÔNG đổi.",
+  "code_prefix": "M2-",
+
+  "cloud_url": "https://crm.miraclegroup.vn/api/attendance/zk-push",
+  "push_secret": "DIEN_ZK_PUSH_SECRET",
+
+  "//interval_sec": "CRM dùng số này để báo «chậm / mất dữ liệu». Lịch 9h + 18h = 54000.",
+  "interval_sec": 54000,
+  "request_timeout_sec": 60,
+  "batch_size": 150,
+
+  "//push_days": "Chỉ đẩy N ngày gần nhất. 0 = đẩy toàn bộ log máy đang giữ.",
+  "push_days": 45
+}

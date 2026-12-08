@@ -1,0 +1,5 @@
+config.json
+*.log
+.venv/
+__pycache__/
+task_state.txt
